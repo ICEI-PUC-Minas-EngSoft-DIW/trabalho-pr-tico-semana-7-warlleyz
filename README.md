@@ -4,12 +4,12 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Warlley Silva Baião Braga
+- Matricula: 928126
 
 ## Print do console do navegador
 
-<<  COLOQUE A IMAGEM AQUI >>
+[PRINT_CONSOLE](print_console.png)
 
 
 
